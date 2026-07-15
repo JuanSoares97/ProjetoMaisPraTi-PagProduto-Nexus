@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexus — Produtividade sem limites</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════ NAVBAR ═══════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-hex">⬡</span>Nexus
+      </a>
+      <ul class="nav-links">
+        <li><a href="#recursos">Recursos</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <button class="btn btn-primary nav-cta" data-cta>Começar Grátis</button>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#recursos" class="mob-link">Recursos</a></li>
+      <li><a href="#sobre" class="mob-link">Sobre</a></li>
+      <li><a href="#contato" class="mob-link">Contato</a></li>
+      <li><button class="btn btn-primary w-full" data-cta>Começar Grátis</button></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section class="hero" id="inicio">
+    <div class="hero-glow"></div>
+    <div class="container hero-layout">
+      <div class="hero-text">
+        <span class="badge">✦ Versão 2.0 disponível agora</span>
+        <h1>Organize sua vida.<br /><span class="gradient-text">Alcance seus objetivos.</span></h1>
+        <p class="hero-sub">Nexus transforma tarefas soltas em progresso real. Gerencie projetos, metas e equipes num único lugar — simples, rápido e poderoso.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-lg" data-cta>Comece Grátis</button>
+          <a href="#recursos" class="btn btn-outline btn-lg">Ver Recursos ↓</a>
+        </div>
+        <p class="hero-note">Grátis para sempre · Sem cartão de crédito</p>
+      </div>
+      <div class="hero-visual">
+        <div class="app-card">
+          <div class="app-header">
+            <span class="app-dots"><i></i><i></i><i></i></span>
+            <span class="app-title-bar">Nexus — Dashboard</span>
+          </div>
+          <div class="app-body">
+            <p class="app-section-label">Tarefas de hoje</p>
+            <div class="task done"><span class="chk">✓</span>Reunião de planejamento Q3</div>
+            <div class="task done"><span class="chk">✓</span>Revisar relatório mensal</div>
+            <div class="task active"><span class="circle"></span>Atualizar roadmap do produto</div>
+            <div class="task"><span class="circle"></span>Apresentação para clientes</div>
+            <div class="task"><span class="circle"></span>Feedback com time de design</div>
+            <div class="app-progress">
+              <div class="prog-labels"><span>Progresso semanal</span><span class="prog-pct">60%</span></div>
+              <div class="prog-track"><div class="prog-fill"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ STATS ═══════════════════ -->
+  <section class="stats">
+    <div class="container stats-row">
+      <div class="stat"><strong>50K+</strong><span>Usuários ativos</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><strong>2M+</strong><span>Tarefas concluídas</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><strong>4.9 ★</strong><span>Avaliação média</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><strong>99.9%</strong><span>Uptime garantido</span></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FEATURES ═══════════════════ -->
+  <section class="section" id="recursos">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Recursos</span>
+        <h2>Tudo que você precisa,<br />nada que você não precisa</h2>
+        <p>Projetado para ser simples por fora e poderoso por dentro.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feat-card">
+          <div class="feat-icon">📋</div>
+          <h3>Gestão de Tarefas</h3>
+          <p>Crie, organize e priorize com arrastar e soltar. Subtarefas, etiquetas e prazos incluídos.</p>
+        </div>
+        <div class="feat-card featured">
+          <span class="feat-badge">Mais popular</span>
+          <div class="feat-icon">🎯</div>
+          <h3>Metas & OKRs</h3>
+          <p>Defina objetivos claros e acompanhe o progresso em tempo real. Conecte tarefas às suas metas maiores.</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon">🤝</div>
+          <h3>Colaboração em Equipe</h3>
+          <p>Compartilhe projetos, atribua tarefas e comunique-se em tempo real. Tudo em um só lugar.</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon">📊</div>
+          <h3>Analytics & Relatórios</h3>
+          <p>Visualize desempenho com dashboards intuitivos. Identifique gargalos e otimize seu fluxo.</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon">🔔</div>
+          <h3>Notificações Inteligentes</h3>
+          <p>Lembretes personalizados no momento certo. Nunca mais perca um prazo importante.</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon">🔒</div>
+          <h3>Segurança Total</h3>
+          <p>Dados protegidos com criptografia ponta a ponta e backups automáticos diários.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SOBRE ═══════════════════ -->
+  <section class="section about-section" id="sobre">
+    <div class="container about-layout">
+      <div class="about-text">
+        <span class="tag">Sobre o Nexus</span>
+        <h2>Construído por quem vive de produtividade</h2>
+        <p>Nascemos da frustração com ferramentas complexas demais ou simples demais. O Nexus é o ponto de equilíbrio perfeito — poderoso para times de alto desempenho, simples para o uso diário.</p>
+        <p>Cada funcionalidade é pensada para remover fricção, não adicionar. Porque acreditamos que a melhor ferramenta é aquela que some do caminho.</p>
+        <ul class="values">
+          <li><span>✦</span> Simplicidade acima de tudo</li>
+          <li><span>✦</span> Feito para humanos, não robôs</li>
+          <li><span>✦</span> Melhoria contínua e transparente</li>
+        </ul>
+      </div>
+      <div class="about-quote">
+        <blockquote>
+          <p class="quote-mark">"</p>
+          <p class="quote-body">O Nexus triplicou minha produtividade pessoal e da minha equipe. É a única ferramenta que uso todos os dias sem exceção.</p>
+          <footer>
+            <div class="avatar">MS</div>
+            <div>
+              <strong>Maria Silva</strong>
+              <span>CEO, Startup BR</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CONTATO ═══════════════════ -->
+  <section class="section" id="contato">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Contato</span>
+        <h2>Fale com a gente</h2>
+        <p>Dúvidas, sugestões ou só quer dizer oi? Estamos aqui.</p>
+      </div>
+      <div class="contact-layout">
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Nome <span class="req">*</span></label>
+              <input type="text" id="name" name="name" placeholder="Seu nome completo" />
+              <span class="err" id="nameErr"></span>
+            </div>
+            <div class="field">
+              <label for="email">E-mail <span class="req">*</span></label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" />
+              <span class="err" id="emailErr"></span>
+            </div>
+          </div>
+
+          <!-- ViaCep -->
+          <div class="form-row">
+            <div class="field">
+              <label for="cep">CEP <span class="cep-hint">(preenche o endereço automaticamente)</span></label>
+              <div class="cep-wrap">
+                <input type="text" id="cep" name="cep" placeholder="00000-000" maxlength="9" autocomplete="postal-code" />
+                <span class="cep-spinner" id="cepSpinner" aria-hidden="true"></span>
+              </div>
+              <span class="err" id="cepErr"></span>
+            </div>
+            <div class="field">
+              <label for="logradouro">Endereço</label>
+              <input type="text" id="logradouro" placeholder="Preenchido via CEP" readonly />
+            </div>
+          </div>
+          <div class="form-row cep-extra" id="cepExtra" style="display:none">
+            <div class="field">
+              <label for="bairro">Bairro</label>
+              <input type="text" id="bairro" readonly />
+            </div>
+            <div class="field">
+              <label for="cidade">Cidade / UF</label>
+              <input type="text" id="cidade" readonly />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">Mensagem <span class="req">*</span></label>
+            <textarea id="message" name="message" rows="5" placeholder="Como podemos ajudar?"></textarea>
+            <span class="err" id="msgErr"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Enviar Mensagem</button>
+        </form>
+
+        <div class="contact-info">
+          <h3>Outros canais</h3>
+          <div class="info-item"><div class="info-icon">📧</div><div><strong>E-mail</strong><span>contato@nexusapp.com</span></div></div>
+          <div class="info-item"><div class="info-icon">💬</div><div><strong>Chat ao Vivo</strong><span>9h–18h (horário de Brasília)</span></div></div>
+          <div class="info-item"><div class="info-icon">📍</div><div><strong>Localização</strong><span>São Paulo, SP — Brasil</span></div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="footer">
+    <div class="container footer-layout">
+      <div class="footer-brand">
+        <a href="#" class="logo logo-light"><span class="logo-hex">⬡</span>Nexus</a>
+        <p>Produtividade sem limites para você e sua equipe.</p>
+      </div>
+      <nav class="footer-nav">
+        <div class="footer-col">
+          <h4>Produto</h4>
+          <ul><li><a href="#recursos">Recursos</a></li><li><a href="#">Preços</a></li><li><a href="#">Changelog</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <ul><li><a href="#sobre">Sobre</a></li><li><a href="#">Blog</a></li><li><a href="#contato">Contato</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul><li><a href="#">Privacidade</a></li><li><a href="#">Termos de Uso</a></li><li><a href="#">Cookies</a></li></ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Nexus · Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════ MODAL CTA ═══════════════════ -->
+  <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose" aria-label="Fechar">✕</button>
+      <div class="modal-emoji">🎉</div>
+      <h2 id="modalTitle">Você está na lista!</h2>
+      <p>Obrigado pelo interesse no Nexus! Você receberá um e-mail com acesso antecipado em breve.</p>
+      <button class="btn btn-primary" id="modalOk">Entendido!</button>
+    </div>
+  </div>
+
+  <!-- ═══════════════════ TOAST ═══════════════════ -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
